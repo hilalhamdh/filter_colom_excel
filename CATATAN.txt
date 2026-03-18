@@ -1,0 +1,1 @@
+ini digunakan untuk,memfilter data excel, kolom apa saja yang ingin diambil dan juga mengatur colom
